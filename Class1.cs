@@ -10,6 +10,7 @@ namespace SampleCodeNet8
         private string connectionString = "Server=localhost;Database=TestDB;User Id=sa;Password=Password123!;";
         private string jwtSecret = "my-secret-jwt-key-123";
         private string newsecret = "Kishore@12345!";
+        private string tmm = "Kishore@12345!";
 
         // SAST Vulnerability: Path Traversal - CWE-22
         // ---------------------------------------
