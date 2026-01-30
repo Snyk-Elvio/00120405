@@ -8,7 +8,7 @@ namespace SampleCodeNet8
         // --- SECCIÓN VULNERABLE: CREDENCIALES ---
         private string newkey = "secretkey123";
         private string secret = "P@ssw0rd123!";
-        private string connectionString = "Server=localhost;Database=TestDB;User Id=sa;Password=Password123!;";
+        private string connectionString;
         private string jwtSecret = "my-secret-jwt-key-123";
         private string newsecret = "Kishore@12345!";
 
